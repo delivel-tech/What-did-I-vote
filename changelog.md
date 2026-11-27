@@ -1,2 +1,2 @@
 # 1.0.0
-- Edit this file to change your mod's changelog.
+- Initial release for Geode v6.0.0, GD 2.2091.

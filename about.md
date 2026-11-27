@@ -1,6 +1,8 @@
 # ![👍](frame:GJ_like2Btn_001.png?scale=0.45) What did I vote
 **See what you have voted online levels for!**
 
+---
+
 ## About
 > ![ℹ️](frame:GJ_infoIcon_001.png?scale=0.5) <cg>*Click on the **Vote Button** (Like / Dislike) again to know what you have voted for!*</c>
 

@@ -1,2 +1,1 @@
-This file can include information on how users can support you (Ko-Fi or Patreon for example).
-You can also delete this file if you don't need it.
+<cy>What did I vote</c> is completely free to use, however, if you <cp>like it</c> and want to <cg>support the developer</c>, consider a <cy>donation</c> on my [<cg>Boosty</c>](https://boosty.to/deliveltech/about)!

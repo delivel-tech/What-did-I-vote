@@ -13,5 +13,15 @@
 	"description": "Shows if you've liked or disliked a level",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
-	}
+	},
+	"links": {
+		"community": "https://discord.gg/Tunmwu86W3",
+		"source": "https://github.com/delivel-tech/What-did-I-vote"
+	},
+	"tags": [
+		"enhancement",
+		"interface",
+		"offline",
+		"utility"
+	]
 }
