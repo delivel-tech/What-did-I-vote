@@ -11,6 +11,8 @@ class $modify(VoteInfoLayer, LevelInfoLayer) {
     bool init(GJGameLevel* level, bool challenge) {
         if (!LevelInfoLayer::init(level, challenge)) return false;
 
+        // Enabling the button in case the person has already voted.
+        // Using this mod the button is supposed to just always be enabled so I don't check anything and just enable it.
         if (this->m_likeBtn) this->m_likeBtn->setEnabled(true);
 
         return true;
@@ -30,7 +32,6 @@ class $modify(VoteInfoLayer, LevelInfoLayer) {
             false,
             0
         );
-
         bool voted = liked || disliked;
 
         if (voted) {
@@ -41,6 +42,7 @@ class $modify(VoteInfoLayer, LevelInfoLayer) {
     }
 
     void likedItem(LikeItemType type, int id, bool liked) {
+        // This is called after liking / disliking. Basically I re-enable the button after it was disabled.
         LevelInfoLayer::likedItem(type, id, liked);
         if (this->m_likeBtn) this->m_likeBtn->setEnabled(true);
     }
